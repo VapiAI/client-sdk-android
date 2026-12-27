@@ -89,7 +89,7 @@ val assistant = mapOf(
     ),
     "voice" to mapOf(
         "provider" to "11labs",
-        "voiceId" to "pNInz6obpgDQGcFmaJgB"
+        "voiceId" to "talia"
     )
 )
 
